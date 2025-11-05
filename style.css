@@ -1,0 +1,179 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=MuseoModerno:wght@900&family=Roboto:wght@700&display=swap");
+
+
+/* พาเลตสีหลัก */
+:root {
+  --cinza-escuro: #1f1f1f;
+  --cinza-sereno: #dde5ed;
+  --verde-menta: #8dd8c7;
+  --lavanda: #685bc7;
+  --azul-naval: #1f1f1f;
+  --font-main: "Inter", "Prompt", sans-serif;
+}
+
+/* รีเซ็ตพื้นฐาน */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--cinza-sereno);
+  color: var(--cinza-escuro);
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  /* background-color: var(--cinza-escuro); */
+  color: white;
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: px 10px;
+  z-index: 1000;
+}
+
+.logo {
+  width: 150px;
+  height: 150px;
+  background-image: url("logo.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 40px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.menu a:hover,
+.menu a.active {
+  color: var(--verde-menta);
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(180deg, var(--azul-naval), var(--lavanda));
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 7rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, var(--verde-menta), var(--cinza-sereno));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+.hero button {
+  background-color: var(--cinza-escuro);
+  color: var(--verde-menta);
+  border: none;
+  padding: 16px 30px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.hero button:hover {
+  background-color: #000000;
+  transform: translateY(-3px);
+}
+
+/* Overview Section */
+.overview {
+  min-height: 100vh;
+  background-color: white;
+  text-align: center;
+  padding: 30px 80px 100px;
+}
+
+.overview h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+   margin-top: 30px;
+  color: var(--azul-naval);
+}
+
+.overview .subtext {
+  font-size: 1rem;
+  color: #555;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+/* Dashboard iframe */
+.dashboard-frame {
+  width: 110 0%;
+  height: 700px;
+  margin: 0 auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Application & Team Sections */
+.section {
+  min-height: 70vh;
+  background-color: var(--cinza-sereno);
+  padding: 100px 80px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: var(--azul-naval);
+}
+
+.section p {
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 0 auto;
+  color: #444;
+}
+
+/* Footer */
+footer {
+  background-color: var(--cinza-escuro);
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
+
